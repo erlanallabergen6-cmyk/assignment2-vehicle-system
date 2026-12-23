@@ -23,7 +23,9 @@ Open a terminal in the project root directory and run:
 cd src
 javac *.java
 java Main
-D. Screenshots
+***D. Screenshots***
+![Program Output](docs/screenshots/output.png)
+
 
 ***E. Reflection***
 Using inheritance significantly simplified the design by eliminating code duplication. Instead of declaring brand, year, and driver-related logic separately in Car, Motorcycle, and Truck, all common structure was centralized in the abstract Vehicle superclass. Storing all objects inside a single Vehicle array also made processing them in Main clean and scalable.
